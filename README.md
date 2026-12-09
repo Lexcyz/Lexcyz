@@ -1,4 +1,4 @@
-![Banner]([https://res.cloudinary.com/dmzobcbbt/image/upload/v1796811105/banners_Lexcy_ctzlol.png])
+![Banner]([https://res.cloudinary.com/dmzobcbbt/image/upload/v1796811105/banners_Lexcy_ctzlol.png)
 <div align="center">
   <!-- 📌 คอลัมน์ซ้าย -->
   <div align="left" style="display: inline-block; width: 49%; vertical-align: top;">
