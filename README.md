@@ -3,7 +3,7 @@
   <!-- 📌 คอลัมน์ซ้าย -->
   <div align="left" style="display: inline-block; width: 49%; vertical-align: top;">
     <h2 style="font-size: 22px;">What I Do?</h2>
-    <p style="font-size: 16px;">make roblox script , website , Graphic Designer </p>
+    <p style="font-size: 16px;">Roblox Script , Website , Graphic Designer </p>
   </div>
 
   <!-- 📌 คอลัมน์ขวา -->
